@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNO vs Computer</title>
+    <link rel="stylesheet" href="uno.css">
+    <script src="uno.js" defer></script>
+</head>
+<body>
+    <div class="game-container">
+        <h1>UNO vs Computer</h1>
+
+        <div class="game-area">
+            <div class="computer-hand">
+                <h2>Computer</h2>
+                <div id="computer-cards" class="hand"></div>
+            </div>
+
+            <div class="play-area">
+                <h2>Top Card</h2>
+                <div id="top-card" class="card"></div>
+            </div>
+
+            <div class="player-hand">
+                <h2>Your Hand</h2>
+                <div id="player-cards" class="hand"></div>
+            </div>
+        </div>
+
+        <button id="draw-card">Draw Card</button>
+        <p id="message"></p>
+    </div>
+</body>
+</html>

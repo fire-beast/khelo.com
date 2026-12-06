@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Game: Protective vs Aggressive vs Flexible</title>
+  <link rel="stylesheet" href="bet.css">
+</head>
+<body>
+  <div class="game-container">
+    <h1>Protective, Aggressive, Flexible Game</h1>
+    <p>Choose an option for each round and try to win 2 out of 3 rounds!</p>
+
+    <div class="rules">
+      <h3>Rules:</h3>
+      <p><strong>Protective</strong> beats <strong>Aggressive</strong></p>
+      <p><strong>Aggressive</strong> beats <strong>Flexible</strong></p>
+      <p><strong>Flexible</strong> beats <strong>Protective</strong></p>
+    </div>
+
+    <div class="choices">
+      <button class="choice" onclick="playerChoose('protective')">Protective</button>
+      <button class="choice" onclick="playerChoose('aggressive')">Aggressive</button>
+      <button class="choice" onclick="playerChoose('flexible')">Flexible</button>
+    </div>
+
+    <div class="round-result">
+      <h3>Round: <span id="round-num">1</span></h3>
+      <p id="game-status">Make your choice!</p>
+    </div>
+
+    <div class="game-status">
+      <p>Player Score: <span id="player-score">0</span></p>
+      <p>Computer Score: <span id="computer-score">0</span></p>
+    </div>
+
+    <div id="game-over" style="display:none;">
+      <h2>Game Over</h2>
+      <p id="final-result"></p>
+    </div>
+  </div>
+
+  <script src="bet.js"></script>
+</body>
+</html>

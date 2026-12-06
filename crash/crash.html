@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🔥 Crash Game 🔥</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🔥 Crash Game 🔥</h1>
+
+        <div class="balance-area">
+            <p>💰 Balance: <span id="balance">₹1000</span></p>
+        </div>
+
+        <div class="betting-area">
+            <input type="number" id="betAmount" placeholder="Enter Bet Amount" min="1">
+            <button onclick="startGame()">Start Game</button>
+            <button id="cashOutBtn" onclick="cashOut()" disabled>💵 Cash Out</button>
+        </div>
+
+        <div class="graph-area">
+            <canvas id="crashCanvas"></canvas>
+        </div>
+
+        <div class="result-area" id="result"></div>
+    </div>
+
+    <div class="win-effect" id="winEffect"></div>
+    <div class="lose-effect" id="loseEffect"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

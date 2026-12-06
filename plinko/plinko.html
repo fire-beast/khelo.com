@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plinko Game</title>
+  <link rel="stylesheet" href="plinko.css">
+</head>
+<body>
+  <div class="game-container">
+    <h1>🎯 Plinko Game 🎮</h1>
+    <div class="wallet-info">
+      <p>Wallet Balance: $<span id="walletBalance">1000</span></p>
+      <input type="number" id="betAmount" placeholder="Enter Bet Amount" />
+    </div>
+    <div class="plinko-board" id="plinkoBoard"></div>
+    <button id="dropBall">Drop Ball</button>
+    <div class="slots-container" id="slotsContainer">
+    </div>
+    
+    <p class="reward" id="reward">Reward: $0</p>
+  </div>
+
+  <script src="plinko.js"></script>
+</body>
+</html>

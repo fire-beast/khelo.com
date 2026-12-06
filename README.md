@@ -1,57 +1,39 @@
 # khelo.com
 
-Welcome to **khelo.com**! This is an exciting collection of fun and interactive web-based games designed for everyone to enjoy. Dive into the world of gaming with our diverse offerings, each designed to challenge your skills and entertain you for hours.
+A collection of 25 browser games built with plain HTML, CSS and JavaScript. No install, no sign-up: open the homepage and play.
 
-## Table of Contents
-
-- [Features](#features)
-- [Games](#games)
-- [Technologies Used](#technologies-used)
-- [Getting Started](#getting-started)
-- [Contributing](#contributing)
-- [License](#license)
-
-## Features
-
-- A user-friendly interface that makes it easy to navigate between games.
-- Interactive gameplay with visually appealing graphics.
-- A collection of classic games that are easy to pick up and play.
+![Homepage](docs/screenshots/home.png)
 
 ## Games
 
-1. **Mines Game**
-   - Try your luck and find the hidden treasures without hitting a mine!
+**Classics:** Tic-Tac-Toe, Snake, 2048, Memory, Simon Says, Hangman (guess the country), Guess the Number, Rock Paper Scissors, Connect 4
 
-2. **Tic Tac Toe**
-   - play against the computer in this classic game of strategy!
+**Cards and casino-style (play points only, no real money):** Blackjack, UNO vs Computer, War, Slot Machine, Plinko, Mines, Crash, Coin Flip, 7 Up / 7 Down, Bet (Protective vs Aggressive vs Flexible)
 
-3. **Memory Game**
-   - Test your memory skills by matching pairs of cards!
+**More:** Hand Cricket, Gravity Switch (multiplayer), Fantasy Stock Market
 
-4. **Rock Paper Scissors**
-   - Play this timeless game against the computer and see who wins!
+| Blackjack | Plinko | UNO |
+|---|---|---|
+| ![Blackjack](docs/screenshots/blackjack.png) | ![Plinko](docs/screenshots/plinko.png) | ![UNO](docs/screenshots/uno.png) |
 
-5. **Simon Says**
-   - Follow the sequence and try not to make a mistake in this memory challenge!
-     
-6. **2048**
-   - Slide tiles to combine them and reach the ultimate goal of 2048!
-7. **snake**
-   - A classic snake game where you control a snake to collect food. The more food you collect, the longer the snake gets.
-   - Avoid hitting the walls and your own tail!
-     
-8. **hangman**
-   - Guess the letters to reveal a country in this fun hangman game! You have a limited number of attempts.
-   -  If you run out, the game is over!
-   -  A hint will be given when you're close to losing.
-     
-9. **guess Game**
-    - Guess a number between 1 and 50. You have a limited number of attempts.
-    - after each guess, you'll get feedback whether the number is higher or lower.
-    - Can you guess the correct number?
+| 2048 | Snake |
+|---|---|
+| ![2048](docs/screenshots/2048.png) | ![Snake](docs/screenshots/snake.png) |
 
-## Technologies Used
+## Play it locally
 
-- HTML
-- CSS
-- JavaScript
+```bash
+git clone https://github.com/fire-beast/khelo.com.git
+```
+
+Then open `homepage.html` in your browser. Each game lives in its own folder (`html`, `css`, `js` and a cover image).
+
+## Tech
+
+HTML, CSS, JavaScript, with GSAP for some animations.
+
+## Author
+
+**Jeet Shah**: developer and FIDE Master chess player. I also built [chesswithjeet.com](https://chesswithjeet.com), a free chess platform with online play, puzzles, game analysis and opponent preparation.
+
+[LinkedIn](https://www.linkedin.com/in/jeet-shah-79565b454) · [GitHub](https://github.com/fire-beast)

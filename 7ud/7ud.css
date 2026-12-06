@@ -1,0 +1,193 @@
+/* General Game Layout */
+body {
+    font-family: 'Arcade', sans-serif; /* Add a fun arcade font */
+    background: url('https://www.transparenttextures.com/patterns/black-tile.png'); /* Retro pixel background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    overflow: hidden;
+    background-color: #0e0b16; /* Dark background for neon glow */
+}
+
+/* Game Container */
+.game-container {
+    background: rgba(0, 0, 0, 0.8);
+    padding: 40px;
+    border-radius: 20px;
+    width: 450px;
+    text-align: center;
+    color: #fff;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+    border: 2px solid #6e00ff; /* Neon border */
+}
+
+/* Header */
+h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #ff00f7; /* Neon pink for header */
+    text-shadow: 0 0 10px #ff00f7, 0 0 20px #ff00f7, 0 0 30px #ff00f7; /* Glowing text */
+}
+
+/* Wallet Section */
+.wallet {
+    margin-bottom: 20px;
+    font-size: 18px;
+    text-shadow: 0 0 5px #ffffff, 0 0 10px #ffffff;
+}
+
+/* Bet Input */
+.betting {
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 8px 12px;
+    font-size: 16px;
+    width: 120px;
+    border-radius: 8px;
+    border: 2px solid #6e00ff; /* Neon border */
+    outline: none;
+    background-color: #1c1b2d;
+    color: #fff;
+    text-align: center;
+}
+
+/* Bet Options Buttons */
+.choices button {
+    background-color: #6e00ff;
+    color: white;
+    border: none;
+    padding: 15px;
+    margin: 10px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.3s;
+    box-shadow: 0 0 10px rgba(110, 0, 255, 0.8); /* Neon glow */
+}
+
+.choices button:hover {
+    background-color: #9b00f7;
+    transform: scale(1.1);
+    box-shadow: 0 0 20px rgba(155, 0, 247, 0.8);
+}
+
+/* Dice Section */
+.dice-roll {
+    margin: 20px 0;
+    font-size: 24px;
+    text-shadow: 0 0 5px #ffffff, 0 0 15px #ffffff;
+}
+
+.dice-roll span {
+    font-weight: bold;
+    font-size: 30px;
+    color: #6e00ff;
+}
+
+/* Sum Message */
+#sumMessage {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 10px;
+    color: #00ff77;
+    text-shadow: 0 0 5px #00ff77, 0 0 10px #00ff77;
+}
+
+/* Result Section */
+.result {
+    margin-top: 30px;
+    font-size: 20px;
+}
+
+.result p {
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Roll Button */
+.controls button {
+    background-color: #ff00f7;
+    color: white;
+    border: none;
+    padding: 15px 20px;
+    font-size: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    box-shadow: 0 0 10px rgba(255, 0, 247, 0.8);
+}
+
+.controls button:hover {
+    background-color: #ff00c7;
+    transform: scale(1.1);
+    box-shadow: 0 0 20px rgba(255, 0, 199, 0.8);
+}
+
+/* Dice Rolling Animation */
+@keyframes diceRoll {
+    0% {
+        transform: rotate(0deg);
+    }
+    25% {
+        transform: rotate(90deg);
+    }
+    50% {
+        transform: rotate(180deg);
+    }
+    75% {
+        transform: rotate(270deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Dice Shake Animation */
+@keyframes shakeDice {
+    0% {
+        transform: translateX(0);
+    }
+    25% {
+        transform: translateX(10px);
+    }
+    50% {
+        transform: translateX(-10px);
+    }
+    75% {
+        transform: translateX(10px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+/* Dice Container */
+.dice-container {
+    display: inline-block;
+    padding: 20px;
+    border: 2px solid #ff00f7; /* Neon border */
+    border-radius: 10px;
+    margin: 20px;
+    background-color: #222;
+}
+
+.dice-container img {
+    width: 60px;
+    height: 60px;
+    margin: 0 10px;
+    animation: diceRoll 1s ease-out;
+    box-shadow: 0 0 10px #6e00ff; /* Neon dice glow */
+}
+
+/* Animation for Game Over Message */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}

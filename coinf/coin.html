@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🔥 Coin Flip Game 🔥</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🔥 Coin Flip Game 🔥</h1>
+
+        <div class="balance-area">
+            <p>Your Balance: <span id="balance">₹1000</span></p>
+        </div>
+
+        <div class="bet-area">
+            <input type="number" id="betAmount" placeholder="Enter Bet Amount" min="1">
+        </div>
+
+        <div class="coin-container">
+            <div class="coin" id="coin">
+                <div class="side heads">🟡 HEADS</div>
+                <div class="side tails">🟡 TAILS</div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button onclick="flipCoin('heads')">Bet on Heads</button>
+            <button onclick="flipCoin('tails')">Bet on Tails</button>
+        </div>
+
+        <div id="result" class="result-area"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

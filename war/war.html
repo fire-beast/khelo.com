@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>War - Card Game</title>
+    <link rel="stylesheet" href="war.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+    <script src="war.js" defer></script>
+</head>
+<body>
+    <div class="game-container">
+        <h1>War - Card Game</h1>
+
+        <div class="balance-container">
+            <p>Balance: $<span id="balance">1000</span></p>
+        </div>
+
+        <div class="betting-area">
+            <p>Place Your Bet:</p>
+            <button class="chip" data-value="50">$50</button>
+            <button class="chip" data-value="100">$100</button>
+            <button class="chip" data-value="500">$500</button>
+        </div>
+
+        <p>Current Bet: $<span id="current-bet">0</span></p>
+        <div class="table">
+            <div class="card-slot">
+                <h2>Dealer</h2>
+                <div id="dealer-card" class="card"></div>
+            </div>
+
+            <div class="card-slot">
+                <h2>Player</h2>
+                <div id="player-card" class="card"></div>
+            </div>
+        </div>
+
+        <button id="draw-button" disabled>Draw Cards</button>
+        <p id="message"></p>
+    </div>
+</body>
+</html>

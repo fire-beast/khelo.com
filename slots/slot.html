@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slot Machine</title>
+    <link rel="stylesheet" href="slot.css">
+    <script src="slot.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1>🎰 Slot Machine 🎰</h1>
+        <p>Balance: $<span id="balance">1000</span></p>
+
+        <div class="slot-machine">
+            <div class="reel" id="reel1">🍒</div>
+            <div class="reel" id="reel2">🍋</div>
+            <div class="reel" id="reel3">🍊</div>
+        </div>
+
+        <div class="bet-options">
+            <button class="bet-btn" data-value="50">$50</button>
+            <button class="bet-btn" data-value="100">$100</button>
+            <button class="bet-btn" data-value="500">$500</button>
+        </div>
+
+        <button id="spin">SPIN</button>
+        <p id="message"></p>
+    </div>
+</body>
+</html>
