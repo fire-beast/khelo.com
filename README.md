@@ -1,39 +1,98 @@
-# khelo.com
+# 🎮 khelo.com
 
-A collection of 25 browser games built with plain HTML, CSS and JavaScript. No install, no sign-up: open the homepage and play.
+**A little arcade, right in your browser.**
 
-![Homepage](docs/screenshots/home.png)
+Khelo.com is a collection of browser games built with HTML, CSS, and JavaScript. Pick a game, jump in, and play — no installation or account required.
 
-## Games
+<p align="center">
+  <img src="docs/screenshots/home.png" alt="Khelo.com games homepage" width="850">
+</p>
 
-**Classics:** Tic-Tac-Toe, Snake, 2048, Memory, Simon Says, Hangman (guess the country), Guess the Number, Rock Paper Scissors, Connect 4
+## 🕹️ Games
 
-**Cards and casino-style (play points only, no real money):** Blackjack, UNO vs Computer, War, Slot Machine, Plinko, Mines, Crash, Coin Flip, 7 Up / 7 Down, Bet (Protective vs Aggressive vs Flexible)
+There are currently **22 games linked from the homepage**:
 
-**More:** Hand Cricket, Gravity Switch (multiplayer), Fantasy Stock Market
-
-| Blackjack | Plinko | UNO |
-|---|---|---|
-| ![Blackjack](docs/screenshots/blackjack.png) | ![Plinko](docs/screenshots/plinko.png) | ![UNO](docs/screenshots/uno.png) |
-
-| 2048 | Snake |
+| Category | Games |
 |---|---|
-| ![2048](docs/screenshots/2048.png) | ![Snake](docs/screenshots/snake.png) |
+| **Classics & puzzles** | [Tic-Tac-Toe](tictactoe/tictac.html) · [Snake](snake/snake.html) · [2048](2048/2048.html) · [Memory](memory/memory.html) · [Simon Says](simonSays/simonSays.html) · [Hangman](hangman/hangman.html) · [Guess the Number](guessGame/guess.html) · [Rock Paper Scissors](rps/rps.html) · [Connect 4](con4/con4.html) |
+| **Cards & casino-style games** | [Blackjack](blackjack/blackjack.html) · [UNO](uno/uno.html) · [Card War](war/war.html) · [Slots](slots/slot.html) · [Plinko](plinko/plinko.html) · [Mines](mines/mines.html) · [Crash](crash/crash.html) · [Coin Flip](coinf/coin.html) · [7 Up and Down](7ud/7ud.html) · [Strategy Game](bet/bet.html) |
+| **Arcade & experiments** | [Cricket](cricket/cricket.html) · [Gravity Switch](gswitch/index.html) · [Predict Stock](stock/stock.html) |
 
-## Play it locally
+<p align="center">
+  <img src="docs/screenshots/blackjack.png" alt="Blackjack" width="260">
+  <img src="docs/screenshots/plinko.png" alt="Plinko" width="260">
+  <img src="docs/screenshots/uno.png" alt="UNO" width="260">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/2048.png" alt="2048" width="260">
+  <img src="docs/screenshots/snake.png" alt="Snake" width="260">
+</p>
+
+## ✨ Highlights
+
+- A collection of quick-to-start games in one place.
+- Separate game folders and pages, making the projects easy to explore.
+- Responsive browser-based experiences.
+- No installation or sign-up required.
+- Built as a hands-on project for experimenting with interactive web development.
+
+## 🧰 Built with
+
+- **HTML5** for structure
+- **CSS3** for styling and layouts
+- **JavaScript** for game logic and interactions
+- **GSAP** for animations in selected experiences
+
+## 🚀 Run locally
+
+Clone the repository:
 
 ```bash
 git clone https://github.com/fire-beast/khelo.com.git
+cd khelo.com
 ```
 
-Then open `homepage.html` in your browser. Each game lives in its own folder (`html`, `css`, `js` and a cover image).
+Start a local static server from the project root:
 
-## Tech
+```bash
+python -m http.server 8000
+```
 
-HTML, CSS, JavaScript, with GSAP for some animations.
+Then open [http://localhost:8000](http://localhost:8000).
 
-## Author
+You can also open homepage.html directly in a browser, although using a local server is recommended for more consistent behaviour.
 
-**Jeet Shah**: developer and FIDE Master chess player. I also built [chesswithjeet.com](https://chesswithjeet.com), a free chess platform with online play, puzzles, game analysis and opponent preparation.
+## 🌐 Publish with GitHub Pages
 
-[LinkedIn](https://www.linkedin.com/in/jeet-shah-79565b454) · [GitHub](https://github.com/fire-beast)
+Khelo.com is a static HTML/CSS/JavaScript project, so it can be hosted on GitHub Pages.
+
+1. Open the repository's **Settings** tab.
+2. Select **Pages** in the sidebar.
+3. Under **Build and deployment**, choose **Deploy from a branch**.
+4. Select the main branch and the /(root) folder.
+5. Save and wait for GitHub Pages to publish the site.
+
+The repository root includes an index.html entry point that forwards visitors to homepage.html.
+
+Once published, the project URL should be:
+
+**https://fire-beast.github.io/khelo.com/**
+
+GitHub Pages serves static files only. Any game feature that depends on an external service or backend will still need that service to be available.
+
+## ⚠️ About game points
+
+Games with betting-style mechanics are for entertainment and experimentation only. They use virtual points and do not offer real-money gambling, cash prizes, or cash-outs.
+
+## 👨‍💻 Author
+
+**Jeet Shah** — developer and FIDE Master chess player.
+
+- [GitHub](https://github.com/fire-beast)
+- [LinkedIn](https://www.linkedin.com/in/jeet-shah-79565b454)
+- [Chess with Jeet](https://chesswithjeet.com)
+
+---
+
+If you enjoy the games, feel free to explore the code and share the project!
